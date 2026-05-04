@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Shopping Cart</title>
+    <!-- Modern clean font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Products Section -->
+        <section class="products-section">
+            <h2>Available Gear</h2>
+            <div id="products-grid" class="products-grid">
+                <!-- Javascript will load the products in here dynamically -->
+            </div>
+        </section>
+
+        <!-- Cart Section -->
+        <section class="cart-section">
+            <h2>Your Cart</h2>
+            
+            <div class="cart-container">
+                <ul id="cart-list" class="cart-list">
+                    <!-- Javascript will push cart items in here -->
+                </ul>
+                
+                <div class="cart-summary">
+                    <div class="total-row">
+                        <span>Total Items:</span>
+                        <span id="total-count">0</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Total Price:</span>
+                        <span id="total-price">₹0</span>
+                    </div>
+                    <button class="checkout-btn" onclick="buy()">Checkout</button>
+                    <button class="clear-btn" onclick="empty()">Clear Cart</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
